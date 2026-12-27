@@ -1,1 +1,1 @@
-# streator-bulldogs-stats
+# Streator Bulldog Wrestling Club

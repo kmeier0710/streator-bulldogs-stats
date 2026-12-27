@@ -1,0 +1,2780 @@
+{
+  "updatedAt": "2026-12-27T19:50:53.413Z",
+  "season": "2026-27",
+  "quote": {
+    "text": "There's no point to do something if you're not going to push yourself to try to do it to the best of your ability.",
+    "by": "J'den Cox"
+  },
+  "wrestlers": [
+    {
+      "id": "w0",
+      "name": "Cameron Tutko",
+      "div": "Novice",
+      "wt": "94",
+      "cur": true
+    },
+    {
+      "id": "w2",
+      "name": "Wyatt Ferguson",
+      "div": "Intermediate",
+      "wt": "77.4",
+      "cur": true
+    },
+    {
+      "id": "w3",
+      "name": "Kaleb Meier",
+      "div": "Novice",
+      "wt": "105.8",
+      "cur": true
+    },
+    {
+      "id": "w4",
+      "name": "Blaize Missel",
+      "div": "Novice",
+      "wt": "83.9",
+      "cur": true
+    },
+    {
+      "id": "w6",
+      "name": "Lillian Dorsam",
+      "div": "Intermediate",
+      "wt": "104.0",
+      "cur": true
+    },
+    {
+      "id": "w7",
+      "name": "Remington Ferguson",
+      "div": "Novice",
+      "wt": "133.8",
+      "cur": true
+    },
+    {
+      "id": "w8",
+      "name": "Maddex Lansford",
+      "div": "Novice",
+      "wt": "115",
+      "cur": true
+    },
+    {
+      "id": "w9",
+      "name": "Karson Mauk",
+      "div": "Bantam",
+      "wt": "63",
+      "cur": true
+    },
+    {
+      "id": "w17",
+      "name": "Jeremiah Krizmanic",
+      "div": "Bantam",
+      "wt": "70",
+      "cur": true
+    },
+    {
+      "id": "w18",
+      "name": "Reid Austin",
+      "div": "Novice",
+      "wt": "",
+      "cur": true
+    },
+    {
+      "id": "w19",
+      "name": "Grayson Dutko",
+      "div": "Intermediate",
+      "wt": "87.4",
+      "cur": true
+    },
+    {
+      "id": "w20",
+      "name": "Bryson Lurz",
+      "div": "Bantam",
+      "wt": "63",
+      "cur": true
+    },
+    {
+      "id": "w21",
+      "name": "Kennedy Meier",
+      "div": "Bantam",
+      "wt": "84",
+      "cur": true
+    },
+    {
+      "id": "w22",
+      "name": "Baker Masley",
+      "div": "Tot",
+      "wt": "60",
+      "cur": true
+    },
+    {
+      "id": "w23",
+      "name": "Hudson Dutko",
+      "div": "Novice",
+      "wt": "177",
+      "cur": true
+    },
+    {
+      "id": "w25",
+      "name": "Wesley Meier",
+      "div": "Tot",
+      "wt": "49",
+      "cur": true
+    },
+    {
+      "id": "w27",
+      "name": "Leonardo Velazquez",
+      "div": "Senior",
+      "wt": "73",
+      "cur": true
+    },
+    {
+      "id": "w30",
+      "name": "Nash Barichello",
+      "div": "Bantam",
+      "wt": "64",
+      "cur": true
+    },
+    {
+      "id": "w32",
+      "name": "Landen Schaibley",
+      "div": "Intermediate",
+      "wt": "151",
+      "cur": true
+    },
+    {
+      "id": "w35",
+      "name": "Abel Rivers",
+      "div": "Intermediate",
+      "wt": "95",
+      "cur": true
+    },
+    {
+      "id": "w36",
+      "name": "Demetrius Farris",
+      "div": "Bantam",
+      "wt": "70",
+      "cur": true
+    },
+    {
+      "id": "w38",
+      "name": "Franklin Finney",
+      "div": "Tot",
+      "wt": "47",
+      "cur": true
+    },
+    {
+      "id": "w39",
+      "name": "Hunter Sellers",
+      "div": "Novice",
+      "wt": "105",
+      "cur": true
+    },
+    {
+      "id": "w40",
+      "name": "Jett Barnett",
+      "div": "Novice",
+      "wt": "141",
+      "cur": true
+    },
+    {
+      "id": "w41",
+      "name": "Maverick Baker",
+      "div": "Tot",
+      "wt": "",
+      "cur": true
+    },
+    {
+      "id": "w44",
+      "name": "Rayland Rivers",
+      "div": "Senior",
+      "wt": "108",
+      "cur": true
+    }
+  ],
+  "tournaments": [
+    {
+      "id": "t15",
+      "name": "Falcon Funfrawl",
+      "date": "2026-12-05",
+      "loc": ""
+    },
+    {
+      "id": "t16",
+      "name": "Lil' Coalers Clash",
+      "date": "2026-12-06",
+      "loc": "",
+      "tp": 10,
+      "tt": 13
+    },
+    {
+      "id": "t17",
+      "name": "Titan Rumble",
+      "date": "2026-12-13",
+      "loc": "El Paso"
+    },
+    {
+      "id": "t18",
+      "name": "Morris Yeti Bash",
+      "date": "2026-12-19",
+      "loc": "Morris",
+      "tp": 20,
+      "tt": 30
+    },
+    {
+      "id": "t19",
+      "name": "309 Winter Classic",
+      "date": "2026-12-20",
+      "loc": "Washington, IL",
+      "tp": 17,
+      "tt": 30
+    },
+    {
+      "id": "t20",
+      "name": "DC Bolts Bash",
+      "date": "2026-12-27",
+      "loc": "Dunlap"
+    },
+    {
+      "id": "t21",
+      "name": "Bob Jahn Memorial",
+      "date": "2027-01-03",
+      "loc": "Bolingbrook"
+    },
+    {
+      "id": "t22",
+      "name": "Pontiac Kids Open",
+      "date": "2027-01-10",
+      "loc": "Pontiac"
+    },
+    {
+      "id": "t23",
+      "name": "Lil Reaper Classic",
+      "date": "2027-01-17",
+      "loc": "Plano"
+    },
+    {
+      "id": "t24",
+      "name": "Battle of Ragnarok",
+      "date": "2027-01-24",
+      "loc": "Coal City"
+    },
+    {
+      "id": "t25",
+      "name": "LaSalle-Peru",
+      "date": "2027-01-31",
+      "loc": "LaSalle-Peru"
+    },
+    {
+      "id": "t26",
+      "name": "Streator Bulldog Open",
+      "date": "2027-02-07",
+      "loc": "Streator (home)"
+    },
+    {
+      "id": "t27",
+      "name": "Clipper Clash",
+      "date": "2027-02-21",
+      "loc": "Amboy"
+    },
+    {
+      "id": "t28",
+      "name": "IKWF Regionals",
+      "date": "2027-02-27",
+      "loc": "West · site TBA (Feb 27 or 28)"
+    },
+    {
+      "id": "t29",
+      "name": "IKWF Sectionals",
+      "date": "2027-03-06",
+      "loc": "West · site TBA"
+    },
+    {
+      "id": "t30",
+      "name": "IKWF State",
+      "date": "2027-03-11",
+      "loc": "Peoria Civic Center, Peoria (Mar 11–13)"
+    }
+  ],
+  "entries": [
+    {
+      "id": "e209",
+      "w": "w21",
+      "t": "t15",
+      "div": "",
+      "wt": "84",
+      "pl": 2,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e210",
+      "w": "w3",
+      "t": "t15",
+      "div": "",
+      "wt": "108",
+      "pl": 3,
+      "sn": null,
+      "ln": "Falcon funfrawl"
+    },
+    {
+      "id": "e211",
+      "w": "w20",
+      "t": "t16",
+      "div": "",
+      "wt": "64-65",
+      "pl": 4,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e212",
+      "w": "w17",
+      "t": "t16",
+      "div": "",
+      "wt": "67-70",
+      "pl": 1,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e213",
+      "w": "w2",
+      "t": "t16",
+      "div": "",
+      "wt": "75-79",
+      "pl": 4,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e214",
+      "w": "w19",
+      "t": "t16",
+      "div": "",
+      "wt": "81-85",
+      "pl": 2,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e215",
+      "w": "w6",
+      "t": "t16",
+      "div": "",
+      "wt": "95-101",
+      "pl": 1,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e216",
+      "w": "w4",
+      "t": "t16",
+      "div": "",
+      "wt": "85-90",
+      "pl": 4,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e217",
+      "w": "w3",
+      "t": "t16",
+      "div": "",
+      "wt": "96-105",
+      "pl": 2,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e218",
+      "w": "w8",
+      "t": "t16",
+      "div": "",
+      "wt": "112-120",
+      "pl": 1,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e219",
+      "w": "w7",
+      "t": "t16",
+      "div": "",
+      "wt": "138-199",
+      "pl": 2,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e220",
+      "w": "w27",
+      "t": "t16",
+      "div": "",
+      "wt": "74-76",
+      "pl": 4,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e221",
+      "w": "w44",
+      "t": "t16",
+      "div": "",
+      "wt": "111-116",
+      "pl": 4,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e222",
+      "w": "w22",
+      "t": "t17",
+      "div": "",
+      "wt": "58",
+      "pl": 2,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e223",
+      "w": "w25",
+      "t": "t17",
+      "div": "Bantam",
+      "wt": "49",
+      "pl": 4,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e224",
+      "w": "w20",
+      "t": "t17",
+      "div": "",
+      "wt": "63",
+      "pl": 3,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e225",
+      "w": "w30",
+      "t": "t17",
+      "div": "",
+      "wt": "64",
+      "pl": 3,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e226",
+      "w": "w17",
+      "t": "t17",
+      "div": "",
+      "wt": "70",
+      "pl": 3,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e227",
+      "w": "w2",
+      "t": "t17",
+      "div": "",
+      "wt": "77",
+      "pl": 1,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e228",
+      "w": "w19",
+      "t": "t17",
+      "div": "",
+      "wt": "87",
+      "pl": 3,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e229",
+      "w": "w6",
+      "t": "t17",
+      "div": "",
+      "wt": "101",
+      "pl": 2,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e230",
+      "w": "w4",
+      "t": "t17",
+      "div": "",
+      "wt": "85",
+      "pl": 3,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e231",
+      "w": "w3",
+      "t": "t17",
+      "div": "",
+      "wt": "105",
+      "pl": 3,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e232",
+      "w": "w8",
+      "t": "t17",
+      "div": "",
+      "wt": "115",
+      "pl": 3,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e233",
+      "w": "w7",
+      "t": "t17",
+      "div": "",
+      "wt": "135",
+      "pl": 3,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e234",
+      "w": "w23",
+      "t": "t17",
+      "div": "",
+      "wt": "177",
+      "pl": 2,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e235",
+      "w": "w19",
+      "t": "t18",
+      "div": "",
+      "wt": "87.4",
+      "pl": 6,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e236",
+      "w": "w2",
+      "t": "t18",
+      "div": "",
+      "wt": "77.4",
+      "pl": 6,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e237",
+      "w": "w3",
+      "t": "t18",
+      "div": "",
+      "wt": "105.4",
+      "pl": 4,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e238",
+      "w": "w7",
+      "t": "t18",
+      "div": "",
+      "wt": "135.4",
+      "pl": 2,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e239",
+      "w": "w22",
+      "t": "t19",
+      "div": "",
+      "wt": "60",
+      "pl": 3,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e240",
+      "w": "w2",
+      "t": "t19",
+      "div": "",
+      "wt": "77.4",
+      "pl": 2,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e241",
+      "w": "w6",
+      "t": "t19",
+      "div": "",
+      "wt": "101.7",
+      "pl": 1,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e242",
+      "w": "w4",
+      "t": "t19",
+      "div": "",
+      "wt": "83.9",
+      "pl": 1,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e243",
+      "w": "w3",
+      "t": "t19",
+      "div": "",
+      "wt": "105.4",
+      "pl": 2,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e244",
+      "w": "w7",
+      "t": "t19",
+      "div": "",
+      "wt": "135.4",
+      "pl": 3,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e245",
+      "w": "w20",
+      "t": "t21",
+      "div": "",
+      "wt": "63",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e246",
+      "w": "w2",
+      "t": "t21",
+      "div": "",
+      "wt": "77.4",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e247",
+      "w": "w6",
+      "t": "t21",
+      "div": "",
+      "wt": "104.0",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e248",
+      "w": "w4",
+      "t": "t21",
+      "div": "",
+      "wt": "83.9",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e249",
+      "w": "w0",
+      "t": "t21",
+      "div": "",
+      "wt": "94",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e250",
+      "w": "w7",
+      "t": "t21",
+      "div": "",
+      "wt": "133.8",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e251",
+      "w": "w6",
+      "t": "t23",
+      "div": "",
+      "wt": "104.0",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e252",
+      "w": "w4",
+      "t": "t23",
+      "div": "",
+      "wt": "83.9",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e253",
+      "w": "w3",
+      "t": "t23",
+      "div": "",
+      "wt": "105.8",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e254",
+      "w": "w6",
+      "t": "t20",
+      "div": "",
+      "wt": "104.0",
+      "pl": 2,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e257",
+      "w": "w3",
+      "t": "t20",
+      "div": "",
+      "wt": "105.8",
+      "pl": 3,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e258",
+      "w": "w8",
+      "t": "t20",
+      "div": "",
+      "wt": "115",
+      "pl": 1,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e259",
+      "w": "w17",
+      "t": "t21",
+      "div": "",
+      "wt": "70",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e260",
+      "w": "w19",
+      "t": "t21",
+      "div": "",
+      "wt": "87.4",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e261",
+      "w": "w23",
+      "t": "t21",
+      "div": "",
+      "wt": "177",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e262",
+      "w": "w3",
+      "t": "t22",
+      "div": "",
+      "wt": "105.8",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e263",
+      "w": "w4",
+      "t": "t22",
+      "div": "",
+      "wt": "83.9",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e264",
+      "w": "w0",
+      "t": "t22",
+      "div": "",
+      "wt": "94",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e265",
+      "w": "w7",
+      "t": "t22",
+      "div": "",
+      "wt": "133.8",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e266",
+      "w": "w6",
+      "t": "t22",
+      "div": "",
+      "wt": "104.0",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e267",
+      "w": "w2",
+      "t": "t22",
+      "div": "",
+      "wt": "77.4",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e268",
+      "w": "w3",
+      "t": "t25",
+      "div": "",
+      "wt": "105.8",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e269",
+      "w": "w4",
+      "t": "t25",
+      "div": "",
+      "wt": "83.9",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    },
+    {
+      "id": "e270",
+      "w": "w0",
+      "t": "t25",
+      "div": "",
+      "wt": "94",
+      "pl": 0,
+      "sn": null,
+      "ln": ""
+    }
+  ],
+  "matches": [
+    {
+      "id": "mmy69jr2rgpxd",
+      "w": "w3",
+      "t": "t20",
+      "r": "L",
+      "method": "TECH",
+      "det": "",
+      "opp": "Bentley Webster",
+      "club": "MYWC",
+      "rnd": "",
+      "wt": "",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "mmy69japkeaup",
+      "w": "w6",
+      "t": "t20",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Kristen Howard",
+      "club": "SW",
+      "rnd": "",
+      "wt": "",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "mmy67bn2ba75q",
+      "w": "w3",
+      "t": "t20",
+      "r": "L",
+      "method": "TECH",
+      "det": "",
+      "opp": "Jaxson Jaszarowski",
+      "club": "WRES",
+      "rnd": "",
+      "wt": "",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "mmy66d2ly8q9v",
+      "w": "w8",
+      "t": "t20",
+      "r": "W",
+      "method": "FALL",
+      "det": "",
+      "opp": "Koen Allen",
+      "club": "DWC",
+      "rnd": "",
+      "wt": "",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "mmy64met46v8d",
+      "w": "w8",
+      "t": "t20",
+      "r": "W",
+      "method": "FALL",
+      "det": "",
+      "opp": "Tyler Stear",
+      "club": "IW",
+      "rnd": "",
+      "wt": "",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "mmy63figt41z8",
+      "w": "w3",
+      "t": "t20",
+      "r": "W",
+      "method": "FALL",
+      "det": "",
+      "opp": "Paul Lichtenberger",
+      "club": "BCWC",
+      "rnd": "",
+      "wt": "",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "mmy62oyse2xye",
+      "w": "w6",
+      "t": "t20",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Kristen Howard",
+      "club": "SW",
+      "rnd": "",
+      "wt": "",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "mmy62d63l024h",
+      "w": "w8",
+      "t": "t20",
+      "r": "W",
+      "method": "FALL",
+      "det": "",
+      "opp": "Andrew Laurent",
+      "club": "MKWC",
+      "rnd": "",
+      "wt": "",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m60",
+      "w": "w2",
+      "t": "t17",
+      "r": "W",
+      "method": "FALL",
+      "det": "",
+      "opp": "Declan Ritter",
+      "club": "Ridgeview",
+      "rnd": "",
+      "wt": "77",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m61",
+      "w": "w2",
+      "t": "t17",
+      "r": "W",
+      "method": "FALL",
+      "det": "",
+      "opp": "Brantley More",
+      "club": "Dwight",
+      "rnd": "",
+      "wt": "77",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m62",
+      "w": "w2",
+      "t": "t17",
+      "r": "W",
+      "method": "FALL",
+      "det": "",
+      "opp": "Brecken Schumacher",
+      "club": "Eureka",
+      "rnd": "",
+      "wt": "77",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m63",
+      "w": "w2",
+      "t": "t16",
+      "r": "L",
+      "method": "FALL",
+      "det": "0:47",
+      "opp": "Maddux Morgan",
+      "club": "Wilmington Wrestling Club",
+      "rnd": "",
+      "wt": "75-79",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m64",
+      "w": "w2",
+      "t": "t16",
+      "r": "L",
+      "method": "DEC",
+      "det": "3-9",
+      "opp": "Waylon Cryder",
+      "club": "Lil Coalers",
+      "rnd": "",
+      "wt": "75-79",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m65",
+      "w": "w2",
+      "t": "t16",
+      "r": "L",
+      "method": "FALL",
+      "det": "0:55",
+      "opp": "Bryson Fisher",
+      "club": "Peotone Little Devils",
+      "rnd": "",
+      "wt": "75-79",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m92",
+      "w": "w3",
+      "t": "t17",
+      "r": "W",
+      "method": "FALL",
+      "det": "",
+      "opp": "Logan Dill",
+      "club": "DC",
+      "rnd": "",
+      "wt": "105",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m93",
+      "w": "w3",
+      "t": "t17",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Hunter Lyons",
+      "club": "",
+      "rnd": "",
+      "wt": "105",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m94",
+      "w": "w3",
+      "t": "t17",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Jack Tjelle",
+      "club": "Dwight",
+      "rnd": "",
+      "wt": "105",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m95",
+      "w": "w3",
+      "t": "t16",
+      "r": "L",
+      "method": "FALL",
+      "det": "1:25",
+      "opp": "Drake Figge",
+      "club": "Lil Coalers",
+      "rnd": "",
+      "wt": "96-105",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m96",
+      "w": "w3",
+      "t": "t16",
+      "r": "W",
+      "method": "FALL",
+      "det": "1:56",
+      "opp": "Eli Wendler",
+      "club": "Lil Coalers",
+      "rnd": "",
+      "wt": "96-105",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m97",
+      "w": "w3",
+      "t": "t16",
+      "r": "W",
+      "method": "TECH",
+      "det": "19-3",
+      "opp": "Christian Hernandez",
+      "club": "Callan Wrestling Academy",
+      "rnd": "",
+      "wt": "96-105",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m98",
+      "w": "w3",
+      "t": "t15",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "",
+      "club": "",
+      "rnd": "",
+      "wt": "",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m99",
+      "w": "w3",
+      "t": "t15",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "",
+      "club": "",
+      "rnd": "",
+      "wt": "",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m100",
+      "w": "w3",
+      "t": "t15",
+      "r": "W",
+      "method": "FALL",
+      "det": "",
+      "opp": "",
+      "club": "",
+      "rnd": "",
+      "wt": "",
+      "dv": "",
+      "tn": "Falcon funfawl"
+    },
+    {
+      "id": "m138",
+      "w": "w4",
+      "t": "t17",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Noah Carter",
+      "club": "DC",
+      "rnd": "",
+      "wt": "85",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m139",
+      "w": "w4",
+      "t": "t17",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Gunnetsyn Schulz",
+      "club": "Iguanas",
+      "rnd": "",
+      "wt": "85",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m140",
+      "w": "w4",
+      "t": "t17",
+      "r": "W",
+      "method": "FALL",
+      "det": "",
+      "opp": "Jay Dudgeon",
+      "club": "Ridgeview",
+      "rnd": "",
+      "wt": "85",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m141",
+      "w": "w4",
+      "t": "t16",
+      "r": "L",
+      "method": "FALL",
+      "det": "1:56",
+      "opp": "Maddox Noonan",
+      "club": "Ottawa Wolfpack Wrestling Club",
+      "rnd": "",
+      "wt": "85-90",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m142",
+      "w": "w4",
+      "t": "t16",
+      "r": "L",
+      "method": "FALL",
+      "det": "0:38",
+      "opp": "Keegan Cumbee",
+      "club": "Callan Wrestling Academy",
+      "rnd": "",
+      "wt": "85-90",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m143",
+      "w": "w4",
+      "t": "t16",
+      "r": "L",
+      "method": "FALL",
+      "det": "0:39",
+      "opp": "Leo Christensen",
+      "club": "Lil Coalers",
+      "rnd": "",
+      "wt": "85-90",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m203",
+      "w": "w6",
+      "t": "t17",
+      "r": "L",
+      "method": "MAJOR",
+      "det": "",
+      "opp": "Harper Kemp",
+      "club": "Iguana",
+      "rnd": "",
+      "wt": "101",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m204",
+      "w": "w6",
+      "t": "t17",
+      "r": "W",
+      "method": "FALL",
+      "det": "",
+      "opp": "Vivian Brockel",
+      "club": "Peoria",
+      "rnd": "",
+      "wt": "101",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m205",
+      "w": "w6",
+      "t": "t17",
+      "r": "W",
+      "method": "FALL",
+      "det": "",
+      "opp": "Sophia Gomez",
+      "club": "Iguana",
+      "rnd": "",
+      "wt": "101",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m206",
+      "w": "w6",
+      "t": "t16",
+      "r": "W",
+      "method": "FALL",
+      "det": "0:47",
+      "opp": "Naomi Bishop",
+      "club": "Illinois Valley Wrestling Club",
+      "rnd": "",
+      "wt": "95-101",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m207",
+      "w": "w6",
+      "t": "t16",
+      "r": "W",
+      "method": "MAJOR",
+      "det": "14-3",
+      "opp": "Naomi Bishop",
+      "club": "Illinois Valley Wrestling Club",
+      "rnd": "",
+      "wt": "95-101",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m242",
+      "w": "w7",
+      "t": "t17",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Tanner Buchenau",
+      "club": "SOTC",
+      "rnd": "",
+      "wt": "135",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m243",
+      "w": "w7",
+      "t": "t17",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Charley Crouch",
+      "club": "Iguana",
+      "rnd": "",
+      "wt": "135",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m244",
+      "w": "w7",
+      "t": "t16",
+      "r": "L",
+      "method": "FALL",
+      "det": "0:54",
+      "opp": "Josiah Milton",
+      "club": "Ottawa Wolfpack Wrestling Club",
+      "rnd": "",
+      "wt": "138-199",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m245",
+      "w": "w7",
+      "t": "t16",
+      "r": "W",
+      "method": "FALL",
+      "det": "0:22",
+      "opp": "Kennedy Wix",
+      "club": "Lil Coalers",
+      "rnd": "",
+      "wt": "138-199",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m246",
+      "w": "w7",
+      "t": "t16",
+      "r": "W",
+      "method": "FALL",
+      "det": "0:23",
+      "opp": "Ayden Comer",
+      "club": "Lil Coalers",
+      "rnd": "",
+      "wt": "138-199",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m270",
+      "w": "w8",
+      "t": "t17",
+      "r": "W",
+      "method": "MAJOR",
+      "det": "",
+      "opp": "Jackson Jones",
+      "club": "Iguana",
+      "rnd": "",
+      "wt": "115",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m271",
+      "w": "w8",
+      "t": "t17",
+      "r": "L",
+      "method": "TECH",
+      "det": "",
+      "opp": "Easton Brobston",
+      "club": "Iguana",
+      "rnd": "",
+      "wt": "115",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m272",
+      "w": "w8",
+      "t": "t17",
+      "r": "L",
+      "method": "DEC",
+      "det": "",
+      "opp": "Zavin Hesselbring",
+      "club": "Iguana",
+      "rnd": "",
+      "wt": "115",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m273",
+      "w": "w8",
+      "t": "t16",
+      "r": "W",
+      "method": "FALL",
+      "det": "0:48",
+      "opp": "Jaxson Pane",
+      "club": "Peotone Little Devils",
+      "rnd": "",
+      "wt": "112-120",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m274",
+      "w": "w8",
+      "t": "t16",
+      "r": "W",
+      "method": "FALL",
+      "det": "1:34",
+      "opp": "Andrew Laurent",
+      "club": "Metamora Kids Wrestling Club",
+      "rnd": "",
+      "wt": "112-120",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m275",
+      "w": "w8",
+      "t": "t16",
+      "r": "W",
+      "method": "FALL",
+      "det": "1:41",
+      "opp": "Reid Rutherford",
+      "club": "Ottawa Wolfpack Wrestling Club",
+      "rnd": "",
+      "wt": "112-120",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m423",
+      "w": "w17",
+      "t": "t17",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Clayton Hendricks",
+      "club": "EPG",
+      "rnd": "",
+      "wt": "70",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m424",
+      "w": "w17",
+      "t": "t17",
+      "r": "W",
+      "method": "FALL",
+      "det": "",
+      "opp": "Abel Griffith",
+      "club": "EPG",
+      "rnd": "",
+      "wt": "70",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m425",
+      "w": "w17",
+      "t": "t17",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Hudson Kemp",
+      "club": "Iguanas",
+      "rnd": "",
+      "wt": "70",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m426",
+      "w": "w17",
+      "t": "t16",
+      "r": "W",
+      "method": "FALL",
+      "det": "0:56",
+      "opp": "Alfred Perry",
+      "club": "Lil Coalers",
+      "rnd": "",
+      "wt": "67-70",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m427",
+      "w": "w17",
+      "t": "t16",
+      "r": "W",
+      "method": "FALL",
+      "det": "1:00",
+      "opp": "Bradley George",
+      "club": "Peotone Little Devils",
+      "rnd": "",
+      "wt": "67-70",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m428",
+      "w": "w17",
+      "t": "t16",
+      "r": "W",
+      "method": "FALL",
+      "det": "0:43",
+      "opp": "Hudson Bozarth",
+      "club": "Dwight Wrestling Club",
+      "rnd": "",
+      "wt": "67-70",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m437",
+      "w": "w19",
+      "t": "t17",
+      "r": "W",
+      "method": "FALL",
+      "det": "",
+      "opp": "Ezra Pinnetal",
+      "club": "Iguanas",
+      "rnd": "",
+      "wt": "87",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m438",
+      "w": "w19",
+      "t": "t17",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Talon Johnson",
+      "club": "Lincoln",
+      "rnd": "",
+      "wt": "87",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m439",
+      "w": "w19",
+      "t": "t17",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Brantley Iverson",
+      "club": "SOTC",
+      "rnd": "",
+      "wt": "87",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m440",
+      "w": "w19",
+      "t": "t16",
+      "r": "W",
+      "method": "DEC",
+      "det": "10-4",
+      "opp": "Brant Kratochvil",
+      "club": "Lil Coalers",
+      "rnd": "",
+      "wt": "81-85",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m441",
+      "w": "w19",
+      "t": "t16",
+      "r": "W",
+      "method": "MAJOR",
+      "det": "22-9",
+      "opp": "Turner St. Jean",
+      "club": "Peotone Little Devils",
+      "rnd": "",
+      "wt": "81-85",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m442",
+      "w": "w19",
+      "t": "t16",
+      "r": "L",
+      "method": "FALL",
+      "det": "0:32",
+      "opp": "Kyler Murphy",
+      "club": "Wilmington Wrestling Club",
+      "rnd": "",
+      "wt": "81-85",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m449",
+      "w": "w20",
+      "t": "t17",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Tripp Stoller",
+      "club": "PC",
+      "rnd": "",
+      "wt": "63",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m450",
+      "w": "w20",
+      "t": "t17",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Finn Kinsella",
+      "club": "Iguana",
+      "rnd": "",
+      "wt": "63",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m451",
+      "w": "w20",
+      "t": "t17",
+      "r": "W",
+      "method": "FALL",
+      "det": "",
+      "opp": "Hudson Bozarth",
+      "club": "Dwight",
+      "rnd": "",
+      "wt": "63",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m452",
+      "w": "w20",
+      "t": "t16",
+      "r": "L",
+      "method": "FALL",
+      "det": "0:45",
+      "opp": "Vincent Nowicki",
+      "club": "Lil Coalers",
+      "rnd": "",
+      "wt": "64-65",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m453",
+      "w": "w20",
+      "t": "t16",
+      "r": "L",
+      "method": "FALL",
+      "det": "0:56",
+      "opp": "Tanner Sorenson",
+      "club": "Ottawa Wolfpack Wrestling Club",
+      "rnd": "",
+      "wt": "64-65",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m454",
+      "w": "w20",
+      "t": "t16",
+      "r": "L",
+      "method": "FALL",
+      "det": "1:00",
+      "opp": "Luke Wilkins",
+      "club": "Frankfort Gladiator Wrestling",
+      "rnd": "",
+      "wt": "64-65",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m455",
+      "w": "w21",
+      "t": "t15",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "",
+      "club": "",
+      "rnd": "",
+      "wt": "",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m456",
+      "w": "w21",
+      "t": "t15",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "",
+      "club": "",
+      "rnd": "",
+      "wt": "",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m487",
+      "w": "w22",
+      "t": "t17",
+      "r": "W",
+      "method": "FORFEIT",
+      "det": "",
+      "opp": "Leo Miller",
+      "club": "",
+      "rnd": "",
+      "wt": "58",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m488",
+      "w": "w22",
+      "t": "t17",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Kashdyn Fosdick",
+      "club": "",
+      "rnd": "",
+      "wt": "58",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m490",
+      "w": "w23",
+      "t": "t17",
+      "r": "W",
+      "method": "FALL",
+      "det": "",
+      "opp": "Scott Johnson",
+      "club": "EPG",
+      "rnd": "",
+      "wt": "177",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m491",
+      "w": "w23",
+      "t": "t17",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Evan Scrimager",
+      "club": "Iguanas",
+      "rnd": "",
+      "wt": "177",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m492",
+      "w": "w23",
+      "t": "t17",
+      "r": "W",
+      "method": "FALL",
+      "det": "",
+      "opp": "Candon Schneider",
+      "club": "Eureka",
+      "rnd": "",
+      "wt": "177",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m502",
+      "w": "w25",
+      "t": "t17",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Kahlil Fuchs",
+      "club": "",
+      "rnd": "",
+      "wt": "49",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m503",
+      "w": "w25",
+      "t": "t17",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Xander Beal",
+      "club": "",
+      "rnd": "",
+      "wt": "49",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m504",
+      "w": "w25",
+      "t": "t17",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Carter Snow",
+      "club": "",
+      "rnd": "",
+      "wt": "49",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m511",
+      "w": "w27",
+      "t": "t16",
+      "r": "L",
+      "method": "FALL",
+      "det": "1:30",
+      "opp": "Corey Munday",
+      "club": "Callan Wrestling Academy",
+      "rnd": "",
+      "wt": "74-76",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m512",
+      "w": "w27",
+      "t": "t16",
+      "r": "L",
+      "method": "FALL",
+      "det": "0:27",
+      "opp": "Liam Mack",
+      "club": "Morris Wrestling Club",
+      "rnd": "",
+      "wt": "74-76",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m513",
+      "w": "w27",
+      "t": "t16",
+      "r": "L",
+      "method": "FALL",
+      "det": "1:15",
+      "opp": "Kason Hack",
+      "club": "Frankfort Gladiator Wrestling",
+      "rnd": "",
+      "wt": "74-76",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m553",
+      "w": "w30",
+      "t": "t17",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Troy Kull",
+      "club": "Iguanas",
+      "rnd": "",
+      "wt": "64",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m554",
+      "w": "w30",
+      "t": "t17",
+      "r": "W",
+      "method": "FALL",
+      "det": "",
+      "opp": "Bode Schumacher",
+      "club": "",
+      "rnd": "",
+      "wt": "64",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m555",
+      "w": "w30",
+      "t": "t17",
+      "r": "L",
+      "method": "DEC",
+      "det": "",
+      "opp": "Sawyer Morefield",
+      "club": "Ridgeview",
+      "rnd": "",
+      "wt": "64",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m625",
+      "w": "w44",
+      "t": "t16",
+      "r": "L",
+      "method": "FALL",
+      "det": "0:56",
+      "opp": "Grady Jensen",
+      "club": "Lil Coalers",
+      "rnd": "",
+      "wt": "111-116",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m626",
+      "w": "w44",
+      "t": "t16",
+      "r": "L",
+      "method": "FALL",
+      "det": "0:50",
+      "opp": "Jude Keegan",
+      "club": "Callan Wrestling Academy",
+      "rnd": "",
+      "wt": "111-116",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m627",
+      "w": "w44",
+      "t": "t16",
+      "r": "L",
+      "method": "FALL",
+      "det": "0:27",
+      "opp": "Jude Ward",
+      "club": "Metamora Kids Wrestling Club",
+      "rnd": "",
+      "wt": "111-116",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m628",
+      "w": "w25",
+      "t": "t17",
+      "r": "L",
+      "method": "FALL",
+      "det": "",
+      "opp": "Timothy Propp",
+      "club": "",
+      "rnd": "",
+      "wt": "49",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m629",
+      "w": "w3",
+      "t": "t18",
+      "r": "W",
+      "method": "FALL",
+      "det": "0:54",
+      "opp": "Airik Thayer",
+      "club": "Lil Reapers Wrestling Club",
+      "rnd": "Quarterfinal",
+      "wt": "96-105",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m630",
+      "w": "w3",
+      "t": "t18",
+      "r": "L",
+      "method": "FALL",
+      "det": "0:41",
+      "opp": "Timothy Wagner",
+      "club": "Demolition WC",
+      "rnd": "Semifinal",
+      "wt": "96-105",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m631",
+      "w": "w7",
+      "t": "t18",
+      "r": "W",
+      "method": "FALL",
+      "det": "1:46",
+      "opp": "Uzziah Sanchez",
+      "club": "Wilmington Wrestling Club",
+      "rnd": "Quarterfinal",
+      "wt": "127-139",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m632",
+      "w": "w7",
+      "t": "t18",
+      "r": "W",
+      "method": "FALL",
+      "det": "1:16",
+      "opp": "Greyson Kordalewski",
+      "club": "Lemont Bears",
+      "rnd": "Semifinal",
+      "wt": "127-139",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m633",
+      "w": "w3",
+      "t": "t18",
+      "r": "L",
+      "method": "DEC",
+      "det": "4-11",
+      "opp": "Tucker Citta",
+      "club": "Ottawa Wolfpack",
+      "rnd": "3rd Place Match",
+      "wt": "96-105",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m634",
+      "w": "w7",
+      "t": "t18",
+      "r": "L",
+      "method": "FALL",
+      "det": "0:37",
+      "opp": "David Hernandez",
+      "club": "Yorkville Wrestling Club",
+      "rnd": "1st Place Match",
+      "wt": "127-139",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m635",
+      "w": "w2",
+      "t": "t18",
+      "r": "L",
+      "method": "FALL",
+      "det": "0:26",
+      "opp": "Cullen Trainor",
+      "club": "SOTC",
+      "rnd": "Quarterfinal",
+      "wt": "73-77",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m636",
+      "w": "w2",
+      "t": "t18",
+      "r": "W",
+      "method": "DEC",
+      "det": "10-5",
+      "opp": "Sly Scapellato",
+      "club": "DW",
+      "rnd": "Cons. Semi",
+      "wt": "73-77",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m637",
+      "w": "w2",
+      "t": "t18",
+      "r": "L",
+      "method": "FALL",
+      "det": "0:41",
+      "opp": "Will Holley",
+      "club": "TPB",
+      "rnd": "5th Place Match",
+      "wt": "73-77",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m638",
+      "w": "w19",
+      "t": "t18",
+      "r": "L",
+      "method": "FALL",
+      "det": "2:23",
+      "opp": "Harvey Nunez",
+      "club": "TWC",
+      "rnd": "Quarterfinal",
+      "wt": "87-95",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m639",
+      "w": "w19",
+      "t": "t18",
+      "r": "L",
+      "method": "FALL",
+      "det": "0:45",
+      "opp": "Colton Brennan",
+      "club": "DW",
+      "rnd": "5th Place Match",
+      "wt": "87-95",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m641",
+      "w": "w22",
+      "t": "t19",
+      "r": "L",
+      "method": "TECH",
+      "det": "27-11 (2:39)",
+      "opp": "Kashdyn Fosdick",
+      "club": "Iguana Athletics Wrestling Club",
+      "rnd": "Round 1",
+      "wt": "59.8-65.2",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m642",
+      "w": "w22",
+      "t": "t19",
+      "r": "L",
+      "method": "FALL",
+      "det": "1:27",
+      "opp": "Lyric Drake K",
+      "club": "Storm Youth Wrestling Club",
+      "rnd": "Round 2",
+      "wt": "59.8-65.2",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m643",
+      "w": "w2",
+      "t": "t19",
+      "r": "W",
+      "method": "FALL",
+      "det": "0:41",
+      "opp": "Rowan Russell",
+      "club": "Midwest Central Youth WC",
+      "rnd": "Round 1",
+      "wt": "71.6-77.4",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m644",
+      "w": "w2",
+      "t": "t19",
+      "r": "L",
+      "method": "MAJOR",
+      "det": "15-4",
+      "opp": "James Jenkins",
+      "club": "Chatham Wrestling Club",
+      "rnd": "Round 2",
+      "wt": "71.6-77.4",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m645",
+      "w": "w2",
+      "t": "t19",
+      "r": "W",
+      "method": "FALL",
+      "det": "1:38",
+      "opp": "Harrison Webb",
+      "club": "Peoria Razorbacks Wrestling Club",
+      "rnd": "Round 3",
+      "wt": "71.6-77.4",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m646",
+      "w": "w6",
+      "t": "t19",
+      "r": "W",
+      "method": "FALL",
+      "det": "2:44",
+      "opp": "Ashlynn Carrier",
+      "club": "Little Giants WC",
+      "rnd": "Round 1",
+      "wt": "93.7-106",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m647",
+      "w": "w6",
+      "t": "t19",
+      "r": "W",
+      "method": "FALL",
+      "det": "0:53",
+      "opp": "Sharii Newborn",
+      "club": "Peoria Razorbacks Wrestling Club",
+      "rnd": "Round 2",
+      "wt": "93.7-106",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m648",
+      "w": "w4",
+      "t": "t19",
+      "r": "W",
+      "method": "FALL",
+      "det": "1:49",
+      "opp": "George Thompson",
+      "club": "Iguana Athletics Wrestling Club",
+      "rnd": "Round 1",
+      "wt": "77.2-83.9",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m649",
+      "w": "w4",
+      "t": "t19",
+      "r": "W",
+      "method": "TECH",
+      "det": "17-1 (2:00)",
+      "opp": "Ryker Gladitsch",
+      "club": "309 Wrestling",
+      "rnd": "Round 2",
+      "wt": "77.2-83.9",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m650",
+      "w": "w4",
+      "t": "t19",
+      "r": "W",
+      "method": "FALL",
+      "det": "0:58",
+      "opp": "Aiden Ramey",
+      "club": "Iguana Athletics Wrestling Club",
+      "rnd": "Round 3",
+      "wt": "77.2-83.9",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m651",
+      "w": "w3",
+      "t": "t19",
+      "r": "L",
+      "method": "MAJOR",
+      "det": "17-6",
+      "opp": "Jaxson Jaszarowski",
+      "club": "309 Wrestling",
+      "rnd": "Round 1",
+      "wt": "102.2-105.8",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m652",
+      "w": "w3",
+      "t": "t19",
+      "r": "W",
+      "method": "FALL",
+      "det": "2:22",
+      "opp": "Wesley Cumming",
+      "club": "Li`L Trojan Wrestling Club",
+      "rnd": "Round 2",
+      "wt": "102.2-105.8",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m653",
+      "w": "w3",
+      "t": "t19",
+      "r": "W",
+      "method": "TECH",
+      "det": "19-3 (2:20)",
+      "opp": "Lucas Matlock",
+      "club": "DC Wrestling Club",
+      "rnd": "Round 3",
+      "wt": "102.2-105.8",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m654",
+      "w": "w3",
+      "t": "t19",
+      "r": "W",
+      "method": "FALL",
+      "det": "2:59",
+      "opp": "Cooper Patterson",
+      "club": "Iguana Athletics Wrestling Club",
+      "rnd": "Round 5",
+      "wt": "102.2-105.8",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m655",
+      "w": "w7",
+      "t": "t19",
+      "r": "L",
+      "method": "DEC",
+      "det": "9-6 SV",
+      "opp": "Tristan McCoy",
+      "club": "309 Wrestling",
+      "rnd": "Round 1",
+      "wt": "135.7-140.8",
+      "dv": "",
+      "tn": ""
+    },
+    {
+      "id": "m656",
+      "w": "w7",
+      "t": "t19",
+      "r": "L",
+      "method": "FALL",
+      "det": "0:54",
+      "opp": "Owen Swank",
+      "club": "Iguana Athletics Wrestling Club",
+      "rnd": "Round 2",
+      "wt": "135.7-140.8",
+      "dv": "",
+      "tn": ""
+    }
+  ],
+  "brackets": {
+    "Morris Yeti Bash": {
+      "updated": "Dec 19, 2026 · 2:47 PM CST",
+      "source": "FloWrestling (2026 Yeti Bash/Morris Kids WC)",
+      "entries": [
+        {
+          "wrestler": "Kaleb Meier",
+          "bracket": "Boys Novice · 96-105 lbs (8-man, bracket position #5) · Finished 4th place · 1-2 · 1 pin",
+          "weight": "105.4",
+          "opponents": [
+            {
+              "name": "Tucker Citta",
+              "club": "Ottawa Wolfpack Wrestling Club (OWWC), bracket position #2",
+              "bout": "#1097",
+              "mat": "6",
+              "round": "3rd Place Match · Loss Dec 4-11 · Final: 4th place"
+            }
+          ]
+        },
+        {
+          "wrestler": "Remington Ferguson",
+          "bracket": "Boys Novice · 127-139 lbs (6-man / 8-slot, bracket position #6) · Finished 2nd place · 2-1 · 2 pins",
+          "weight": "135.4",
+          "opponents": [
+            {
+              "name": "David Hernandez",
+              "club": "Yorkville Wrestling Club (YWC), bracket position #4",
+              "bout": "#1105",
+              "mat": "7",
+              "round": "1st Place Match · Loss Fall 0:37 · Final: 2nd place"
+            }
+          ]
+        },
+        {
+          "wrestler": "Wyatt Ferguson",
+          "bracket": "Boys Intermediate · 73-77 lbs (8-wrestler bracket) · Finished 6th place · 1-2 · 0 pins",
+          "weight": "77.4",
+          "opponents": [
+            {
+              "name": "Cullen Trainor",
+              "club": "SOTC",
+              "bout": "#3054",
+              "mat": "3",
+              "round": "Quarterfinal · Loss Fall 0:26"
+            },
+            {
+              "name": "Sly Scapellato",
+              "club": "DW",
+              "bout": "#3103",
+              "mat": "2",
+              "round": "Cons. Semi · Win Dec 10-5"
+            },
+            {
+              "name": "Will Holley",
+              "club": "TPB",
+              "bout": "#3169",
+              "mat": "3",
+              "round": "5th Place Match · Loss Fall 0:41 · Final: 6th place"
+            }
+          ]
+        },
+        {
+          "wrestler": "Grayson Dutko",
+          "bracket": "Boys Intermediate · 87-95 lbs (8-wrestler bracket) · Finished 6th place · 0-2 · 0 pins · Cons. Semi BYE",
+          "weight": "87.4",
+          "opponents": [
+            {
+              "name": "Harvey Nunez",
+              "club": "TWC",
+              "bout": "#3067",
+              "mat": "4",
+              "round": "Quarterfinal · Loss Fall 2:23"
+            },
+            {
+              "name": "BYE",
+              "round": "Cons. Semi"
+            },
+            {
+              "name": "Colton Brennan",
+              "club": "DW",
+              "bout": "#3181",
+              "mat": "7",
+              "round": "5th Place Match · Loss Fall 0:45 · Final: 6th place"
+            }
+          ]
+        }
+      ]
+    },
+    "309 Winter Classic": {
+      "updated": "Dec 20, 2026 · 9:02 AM CST",
+      "source": "USA Bracketing (309 Winter Classic, 12/20/2026, Washington, IL)",
+      "entries": [
+        {
+          "wrestler": "Baker Masley",
+          "bracket": "6U · 59.8-65.2 (3-person round robin)",
+          "weight": "59.8-65.2",
+          "opponents": [
+            {
+              "name": "Kashdyn Fosdick",
+              "club": "Iguana Athletics Wrestlin",
+              "round": "Round 1"
+            },
+            {
+              "name": "Lyric Drake K",
+              "club": "Storm youth wrestling",
+              "round": "Round 2"
+            }
+          ]
+        },
+        {
+          "wrestler": "Wyatt Ferguson",
+          "bracket": "10U · 71.6-77.4 (4-person round robin)",
+          "weight": "71.6-77.4",
+          "opponents": [
+            {
+              "name": "Rowan Russell",
+              "club": "Midwest Central Youth Wre",
+              "round": "Round 1"
+            },
+            {
+              "name": "James Jenkins",
+              "club": "Chatham Wrestling Club",
+              "round": "Round 2"
+            },
+            {
+              "name": "Harrison Webb",
+              "club": "Peoria Razorbacks Wrestli",
+              "round": "Round 3"
+            }
+          ]
+        },
+        {
+          "wrestler": "Lillian Dorsam",
+          "bracket": "10U Girls · 93.7-106 (3-person round robin)",
+          "weight": "93.7-106",
+          "opponents": [
+            {
+              "name": "Ashlynn Carrier",
+              "club": "Little Giants Wrestling C",
+              "round": "Round 1"
+            },
+            {
+              "name": "Sharli Newborn",
+              "club": "Peoria Razorbacks Wrestli",
+              "round": "Round 2"
+            }
+          ]
+        },
+        {
+          "wrestler": "Blaize Missel",
+          "bracket": "12U · 77.2-83.9 (4-person round robin)",
+          "weight": "77.2-83.9",
+          "opponents": [
+            {
+              "name": "George Thompson",
+              "club": "Iguana Athletics Wrestlin",
+              "round": "Round 1"
+            },
+            {
+              "name": "Ryker Gladitsch",
+              "club": "309 Wrestling",
+              "round": "Round 2"
+            },
+            {
+              "name": "Aiden Ramey",
+              "club": "Iguana Athletics Wrestlin",
+              "round": "Round 3"
+            }
+          ]
+        },
+        {
+          "wrestler": "Kaleb Meier",
+          "bracket": "12U · 102.2-105.8 (5-person round robin)",
+          "weight": "102.2-105.8",
+          "opponents": [
+            {
+              "name": "J. Jaszarowsk",
+              "club": "30WR",
+              "round": "Round 1"
+            },
+            {
+              "name": "W. Cumming",
+              "club": "LTWC",
+              "round": "Round 2"
+            },
+            {
+              "name": "L. Matlock",
+              "club": "DWC",
+              "round": "Round 3"
+            },
+            {
+              "name": "C. Patterson",
+              "club": "IAWC",
+              "round": "Round 5"
+            }
+          ]
+        },
+        {
+          "wrestler": "Remington Ferguson",
+          "bracket": "12U · 135.7-140.8 (3-person round robin)",
+          "weight": "135.7-140.8",
+          "opponents": [
+            {
+              "name": "Tristan McCoy",
+              "club": "309 Wrestling",
+              "round": "Round 1"
+            },
+            {
+              "name": "Owen Swank",
+              "club": "Iguana Athletics Wrestlin",
+              "round": "Round 2"
+            }
+          ]
+        }
+      ]
+    },
+    "DC Bolts Bash": {
+      "updated": "Dec 27, 2026 · 9:00 AM CST",
+      "source": "FloWrestling (DC Bolts Bash, Dec 27, 2026, Dunlap)",
+      "entries": [
+        {
+          "wrestler": "Lillian Dorsam",
+          "bracket": "Girls Intermediate · GI6 (2 wrestlers, round robin) · Round 1 BYE · Round 2 BYE",
+          "weight": "104",
+          "opponents": [
+            {
+              "name": "BYE",
+              "round": "Round 1"
+            },
+            {
+              "name": "BYE",
+              "round": "Round 2"
+            },
+            {
+              "name": "Kristen Howard",
+              "club": "SW",
+              "round": "Round 3"
+            }
+          ]
+        },
+        {
+          "wrestler": "Maddex Lansford",
+          "bracket": "Novice · 113-123 (4-person round robin, seed 2)",
+          "weight": "115.7",
+          "opponents": [
+            {
+              "name": "Andrew Laurent",
+              "club": "MKWC",
+              "round": "Round 1"
+            },
+            {
+              "name": "Tyler Stear",
+              "club": "IW",
+              "round": "Round 2"
+            },
+            {
+              "name": "Koen Allen",
+              "club": "DWC",
+              "round": "Round 3"
+            }
+          ]
+        },
+        {
+          "wrestler": "Kaleb Meier",
+          "bracket": "Novice · 101-111 (4-person round robin, seed 3)",
+          "weight": "105.7",
+          "opponents": [
+            {
+              "name": "Paul Lichtenberger",
+              "club": "BCWC",
+              "round": "Round 1"
+            },
+            {
+              "name": "Jaxson Jaszarowski",
+              "club": "WRES",
+              "round": "Round 2"
+            },
+            {
+              "name": "Bentley Webster",
+              "club": "MYWC",
+              "round": "Round 3"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "eventLinks": {
+    "2026-12-05|Falcon Funfrawl": {
+      "signup": "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=398800132"
+    },
+    "2026-12-06|Lil' Coalers Clash": {
+      "flyer": "https://docs.google.com/document/d/1G0ZSPoPjGSZeYQ1NUscbPJvM0QvXIWK7LF1RjGiChok/edit?usp=sharing",
+      "signup": "https://forms.gle/cgZu76CZRsJeZi9S8"
+    },
+    "2026-12-13|Titan Rumble": {
+      "flyer": "https://www.ikwf.org/wp-content/uploads/elPasoGridley27.png",
+      "signup": "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=388633132"
+    },
+    "2026-12-19|Morris Yeti Bash": {
+      "flyer": "https://www.trackwrestling.com/tw/uploads/hgizevuw-YetiBash2026Flyer.pdf",
+      "signup": "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=426008132"
+    },
+    "2026-12-20|309 Winter Classic": {
+      "flyer": "https://docs.google.com/document/d/1XhjrigruuTLgKHhQzecWJe2l2mNWpMlwNa9U-e5Pc1I/edit?usp=sharing",
+      "signup": "https://www.usabracketing.com/events/0678c96b-aff6-43aa-9fb5-c401dfacfa65/registration/register/create_registration"
+    },
+    "2026-12-27|DC Bolts Bash": {
+      "flyer": "https://www.trackwrestling.com/tw/uploads/O-1588374132-IMG_5888.jpeg",
+      "signup": "https://www.flowrestling.org/events/16329571/information"
+    },
+    "2027-01-03|Bob Jahn Memorial": {
+      "flyer": "https://www.ikwf.org/wp-content/uploads/bolingbrook27.pdf",
+      "signup": "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=290583132"
+    },
+    "2027-01-10|Pontiac Kids Open": {
+      "flyer": "https://www.ikwf.org/wp-content/uploads/pontiac27.jpeg",
+      "signup": "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=291748132"
+    },
+    "2027-01-17|Lil Reaper Classic": {
+      "flyer": "https://www.trackwrestling.com/tw/uploads/O-1589103132-UPDATED_Lil_Reaper_Classic_Flyer.pdf",
+      "signup": "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=440309132"
+    },
+    "2027-01-24|Battle of Ragnarok": {
+      "flyer": "https://docs.google.com/drawings/d/1G1jPqZ2JUfhSsHDQ0Akpaojc-Atg8szX7YKKh4vgNpI/edit?usp=sharing",
+      "signup": "https://www.usabracketing.com/events/e72bc284-09b9-4547-9d4e-5c6e6db7c90b/?role=public"
+    },
+    "2027-01-31|LaSalle-Peru": {
+      "flyer": "https://www.ikwf.org/wp-content/uploads/lasallePeru27.pdf",
+      "signup": "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=291701132"
+    },
+    "2027-02-07|Streator Bulldog Open": {
+      "flyer": "https://www.ikwf.org/wp-content/uploads/streator27.jpeg",
+      "signup": "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=440361132"
+    },
+    "2027-02-21|Clipper Clash": {
+      "flyer": "https://www.trackwrestling.com/tw/uploads/O-1588160132-clipper_clash_2027_compressed.jpg",
+      "signup": "https://www.flowrestling.org/events/16324432"
+    }
+  }
+}
