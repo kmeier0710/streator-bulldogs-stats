@@ -2724,5 +2724,370 @@
       ]
     }
   },
-  "eventLinks": {}
+  "eventLinks": {},
+  "ageGroups": {
+    "season": "2026–27 SEASON",
+    "heading": "IKWF Age Groups",
+    "updB": "Updated Dec 13, 2026",
+    "updRest": "· Bulldog weights as of that date",
+    "footer": [
+      "The small number on a red class chip is how many Bulldogs are in that class.",
+      "Updated Dec 13, 2026"
+    ],
+    "divs": [
+      {
+        "id": "tot",
+        "name": "Tot",
+        "ages": "Ages 6 & younger",
+        "period": "",
+        "born": "Born Jan 1, 2020 & after · IKWF age 6 & younger on Dec 31, 2026",
+        "boys": [],
+        "girls": [],
+        "notes": [
+          "Tots wrestle club events only, not the State Series."
+        ]
+      },
+      {
+        "id": "bantam",
+        "name": "Bantam",
+        "ages": "Ages 6–8",
+        "period": "1-min periods",
+        "born": "Born Jan 1, 2018 – Dec 31, 2020 · IKWF age 6–8 on Dec 31, 2026",
+        "boys": [
+          "43",
+          "46",
+          "49",
+          "52",
+          "55",
+          "58",
+          "62",
+          "66",
+          "70",
+          "76",
+          "84",
+          "95",
+          "120"
+        ],
+        "girls": [
+          "45",
+          "50",
+          "55",
+          "61",
+          "67",
+          "74",
+          "85",
+          "95",
+          "115"
+        ],
+        "notes": []
+      },
+      {
+        "id": "intermediate",
+        "name": "Intermediate",
+        "ages": "Ages 8–10",
+        "period": "1-min periods",
+        "born": "Born Jan 1, 2016 – Dec 31, 2018 · IKWF age 8–10 on Dec 31, 2026",
+        "boys": [
+          "55",
+          "59",
+          "64",
+          "69",
+          "74",
+          "79",
+          "84",
+          "90",
+          "98",
+          "108",
+          "122",
+          "148",
+          "177"
+        ],
+        "girls": [
+          "53",
+          "57",
+          "62",
+          "67",
+          "72",
+          "77",
+          "82",
+          "88",
+          "95",
+          "115",
+          "135"
+        ],
+        "notes": []
+      },
+      {
+        "id": "novice",
+        "name": "Novice",
+        "ages": "Ages 10–12",
+        "period": "1½-min periods",
+        "born": "Born Jan 1, 2014 – Dec 31, 2016 · IKWF age 10–12 on Dec 31, 2026",
+        "boys": [
+          "60",
+          "64",
+          "69",
+          "74",
+          "80",
+          "86",
+          "93",
+          "100",
+          "108",
+          "116",
+          "125",
+          "134",
+          "154",
+          "178",
+          "215"
+        ],
+        "girls": [
+          "63",
+          "68",
+          "74",
+          "80",
+          "85",
+          "90",
+          "96",
+          "102",
+          "108",
+          "115",
+          "125",
+          "140",
+          "185"
+        ],
+        "notes": []
+      },
+      {
+        "id": "senior",
+        "name": "Senior",
+        "ages": "Ages 12–14",
+        "period": "1½-min periods",
+        "born": "Born Jan 1, 2012 – Dec 31, 2014 · IKWF age 12–14 on Dec 31, 2026",
+        "boys": [
+          "74",
+          "79",
+          "84",
+          "90",
+          "96",
+          "103",
+          "110",
+          "118",
+          "126",
+          "135",
+          "144",
+          "154",
+          "164",
+          "176",
+          "188",
+          "215",
+          "275"
+        ],
+        "girls": [
+          "75",
+          "80",
+          "85",
+          "90",
+          "95",
+          "100",
+          "105",
+          "110",
+          "115",
+          "120",
+          "125",
+          "130",
+          "135",
+          "145",
+          "185",
+          "240"
+        ],
+        "notes": [
+          "Born Sep 1 – Dec 31, 2011: club events only, not the State Series."
+        ]
+      }
+    ],
+    "kids": [
+      {
+        "id": "k0",
+        "name": "Franklin Finney",
+        "div": "tot",
+        "wt": "47",
+        "girls": false
+      },
+      {
+        "id": "k1",
+        "name": "Wesley Meier",
+        "div": "tot",
+        "wt": "49",
+        "girls": false
+      },
+      {
+        "id": "k2",
+        "name": "Baker Masley",
+        "div": "tot",
+        "wt": "60",
+        "girls": false
+      },
+      {
+        "id": "k3",
+        "name": "Maverick Baker",
+        "div": "tot",
+        "wt": "",
+        "girls": false
+      },
+      {
+        "id": "k4",
+        "name": "Bryson Lurz",
+        "div": "bantam",
+        "wt": "63",
+        "girls": false
+      },
+      {
+        "id": "k5",
+        "name": "Karson Mauk",
+        "div": "bantam",
+        "wt": "63",
+        "girls": false
+      },
+      {
+        "id": "k6",
+        "name": "Nash Barichello",
+        "div": "bantam",
+        "wt": "64",
+        "girls": false
+      },
+      {
+        "id": "k7",
+        "name": "Demetrius Farris",
+        "div": "bantam",
+        "wt": "70",
+        "girls": false
+      },
+      {
+        "id": "k8",
+        "name": "Jeremiah Krizmanic",
+        "div": "bantam",
+        "wt": "70",
+        "girls": false
+      },
+      {
+        "id": "k9",
+        "name": "Kennedy Meier",
+        "div": "bantam",
+        "wt": "84",
+        "girls": true
+      },
+      {
+        "id": "k10",
+        "name": "Wyatt Ferguson",
+        "div": "intermediate",
+        "wt": "77.4",
+        "girls": false
+      },
+      {
+        "id": "k11",
+        "name": "Grayson Dutko",
+        "div": "intermediate",
+        "wt": "87.4",
+        "girls": false
+      },
+      {
+        "id": "k12",
+        "name": "Abel Rivers",
+        "div": "intermediate",
+        "wt": "95",
+        "girls": false
+      },
+      {
+        "id": "k13",
+        "name": "Lillian Dorsam",
+        "div": "intermediate",
+        "wt": "104.0",
+        "girls": true
+      },
+      {
+        "id": "k14",
+        "name": "Landen Schaibley",
+        "div": "intermediate",
+        "wt": "151",
+        "girls": false
+      },
+      {
+        "id": "k15",
+        "name": "Blaize Missel",
+        "div": "novice",
+        "wt": "83.9",
+        "girls": false
+      },
+      {
+        "id": "k16",
+        "name": "Cameron Tutko",
+        "div": "novice",
+        "wt": "94",
+        "girls": false
+      },
+      {
+        "id": "k17",
+        "name": "Hunter Sellers",
+        "div": "novice",
+        "wt": "105",
+        "girls": false
+      },
+      {
+        "id": "k18",
+        "name": "Kaleb Meier",
+        "div": "novice",
+        "wt": "105.8",
+        "girls": false
+      },
+      {
+        "id": "k19",
+        "name": "Maddex Lansford",
+        "div": "novice",
+        "wt": "115",
+        "girls": false
+      },
+      {
+        "id": "k20",
+        "name": "Remington Ferguson",
+        "div": "novice",
+        "wt": "133.8",
+        "girls": false
+      },
+      {
+        "id": "k21",
+        "name": "Jett Barnett",
+        "div": "novice",
+        "wt": "141",
+        "girls": false
+      },
+      {
+        "id": "k22",
+        "name": "Hudson Dutko",
+        "div": "novice",
+        "wt": "177",
+        "girls": false
+      },
+      {
+        "id": "k23",
+        "name": "Reid Austin",
+        "div": "novice",
+        "wt": "",
+        "girls": false
+      },
+      {
+        "id": "k24",
+        "name": "Leonardo Velazquez",
+        "div": "senior",
+        "wt": "73",
+        "girls": false
+      },
+      {
+        "id": "k25",
+        "name": "Rayland Rivers",
+        "div": "senior",
+        "wt": "108",
+        "girls": false
+      }
+    ]
+  }
 }
