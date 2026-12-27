@@ -2724,45 +2724,5 @@
       ]
     }
   },
-  "eventLinks": {
-    "2026-12-05|Falcon Funfrawl": {
-      "signup": "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=398800132"
-    },
-    "2026-12-06|Lil' Coalers Clash": {
-      "signup": "https://forms.gle/cgZu76CZRsJeZi9S8"
-    },
-    "2026-12-13|Titan Rumble": {
-      "signup": "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=388633132"
-    },
-    "2026-12-19|Morris Yeti Bash": {
-      "signup": "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=426008132"
-    },
-    "2026-12-20|309 Winter Classic": {
-      "signup": "https://www.usabracketing.com/events/0678c96b-aff6-43aa-9fb5-c401dfacfa65/registration/register/create_registration"
-    },
-    "2026-12-27|DC Bolts Bash": {
-      "signup": "https://www.flowrestling.org/events/16329571/information"
-    },
-    "2027-01-03|Bob Jahn Memorial": {
-      "signup": "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=290583132"
-    },
-    "2027-01-10|Pontiac Kids Open": {
-      "signup": "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=291748132"
-    },
-    "2027-01-17|Lil Reaper Classic": {
-      "signup": "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=440309132"
-    },
-    "2027-01-24|Battle of Ragnarok": {
-      "signup": "https://www.usabracketing.com/events/e72bc284-09b9-4547-9d4e-5c6e6db7c90b/?role=public"
-    },
-    "2027-01-31|LaSalle-Peru": {
-      "signup": "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=291701132"
-    },
-    "2027-02-07|Streator Bulldog Open": {
-      "signup": "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=440361132"
-    },
-    "2027-02-21|Clipper Clash": {
-      "signup": "https://www.flowrestling.org/events/16324432"
-    }
-  }
+  "eventLinks": {}
 }
